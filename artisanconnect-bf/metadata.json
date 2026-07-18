@@ -1,0 +1,6 @@
+{
+  "name": "ArtisanConnect BF",
+  "description": "Plateforme interactive de mise en relation artisans et clients via USSD et SMS au Burkina Faso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
